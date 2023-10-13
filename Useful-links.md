@@ -1,0 +1,2 @@
+* [Postman api contract collection](https://www.postman.com/giordanobruno1548/workspace/zuko/collection/30374762-154787a8-a108-4508-bdf1-51e6c6003b04)
+* [Class diagram](https://drive.google.com/file/d/1A-cE3YFPe3mRstCLA00scgmTsy_OrpW6/view?usp=sharing) 
